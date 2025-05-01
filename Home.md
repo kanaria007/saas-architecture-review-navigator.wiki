@@ -21,7 +21,7 @@ can be used to reason about mathematical ideas — not as theorems, but as **des
 These are not textbook explanations.  
 They are attempts to frame abstract math as reusable design reasoning.
 
-## Included Lenses
+### Included Lenses
 
 - [Isomorphism as Structural Equivalence](group-isomorphism.md)
 - [Quotients as Abstraction Control](group-quotient-structure.md)

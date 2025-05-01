@@ -13,4 +13,17 @@ Here, we explore how the same reasoning architecture can be applied to:
 This is not a dump of articles.  
 It is a map of design lenses in unexpected domains — still following the same structure.
 
-> Start here → [📘 Applied Lenses in Mathematics](./applied/index.md)
+## 📘 Applied Lenses in Mathematics
+
+This section explores how the lens-based structure of the Architecture Navigator  
+can be used to reason about mathematical ideas — not as theorems, but as **design lenses**.
+
+These are not textbook explanations.  
+They are attempts to frame abstract math as reusable design reasoning.
+
+## Included Lenses
+
+- [Isomorphism as Structural Equivalence](group-isomorphism.md)
+- [Quotients as Abstraction Control](group-quotient-structure.md)
+- [Morphisms as Safe Transformation Contracts](morphisms.md)
+

@@ -2,6 +2,10 @@
 
 This wiki hosts **applied, experimental, and cross-domain uses** of the SaaS Architecture Navigator structure.
 
+This Wiki explores what happens when architectural thinking escapes software —  
+and enters mathematics, cognition, and other abstract domains.
+
+
 The main navigator focuses on SaaS system and human-layer design.  
 Here, we explore how the same reasoning architecture can be applied to:
 

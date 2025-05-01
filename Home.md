@@ -31,3 +31,20 @@ They are attempts to frame abstract math as reusable design reasoning.
 - [Quotients as Abstraction Control](group-quotient-structure.md)
 - [Morphisms as Safe Transformation Contracts](morphisms.md)
 
+---
+
+### ⚠️ Note on Authorship and Intent
+
+These mathematical lenses were not written by a mathematician.
+
+They were generated through structured dialogue with GPT-4 —  
+as an experiment in whether design thinking frameworks can scaffold reasoning in domains beyond the author's expertise.
+
+> This is not a mathematical textbook.  
+> It is a test:  
+> Can architectural thinking scaffold understanding — even in mathematics?
+
+Feedback from domain experts is welcome.  
+Corrections, refinements, and alternative perspectives are encouraged.
+
+This is an open experiment in **structuring cognition itself**.

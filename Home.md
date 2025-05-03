@@ -50,3 +50,24 @@ Each topic was treated as a **design reasoning artifact**, not as a fact list.
 
 Corrections and feedback from domain experts are welcome.
 
+---
+
+## 🧾 Justified Praise Protocol
+
+**Experimental extension:**
+
+> Can LLMs express praise — only when structurally justified?
+
+This idea proposes that "praise" is not a policy violation in itself —
+but becomes problematic when it's **ungrounded or opaque**.
+
+This extension introduces a minimal schema:
+
+* Each evaluative statement (praise) must be accompanied by `evidence[]`
+* Evidence types: `Fact`, `Observation`, or `Comparison`
+* Applied in Flexible Mode; disallowed in Strict Mode
+
+Used in AI safety, education, and reviewer prompts.
+Designed to make evaluation itself explainable.
+
+→ [View full schema and example](justified-praise-extension.md)

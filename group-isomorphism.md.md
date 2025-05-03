@@ -3,8 +3,14 @@ title: Group Isomorphism — Structure Preservation
 layer: [Structure, DeepDive]
 category: algebra
 tags: [isomorphism, morphism, group-theory]
-bloom_level: Understand
+bloom_level: Analyze
 license: MIT
+---
+
+## 🧭 Mathematical Reasoning as Architecture
+
+### 🧭 Group Isomorphism — Structure Preservation
+
 ---
 
 ## 🔍 What This Perspective Covers

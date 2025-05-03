@@ -7,13 +7,7 @@ bloom_level: Analyze
 license: MIT
 ---
 
-## 🧭 Mathematical Reasoning as Architecture
-
-### Chapter 2 — Morphisms: Reasoning through Relation, not Structure
-
----
-
-### 🔍 What This Perspective Covers
+## 🔍 What This Perspective Covers
 
 This perspective introduces *morphisms* as architectural design lenses in mathematics.  
 Rather than focusing on individual structures (like sets or groups), we reason through **the relationships between them** — compositionally, abstractly, and safely.

@@ -17,6 +17,25 @@ Here, we explore how the same reasoning architecture can be applied to:
 This is not a dump of articles.  
 It is a map of design lenses in unexpected domains — still following the same structure.
 
+---
+
+## 📘 Reading and Cognition Extensions
+
+This section focuses on *how* the Architecture Navigator is meant to be read — by humans and AIs alike — and how that reading protocol becomes a part of design itself.
+
+These documents are not optional accessories.
+They define the **interpretive grammar** of the entire system.
+
+### Included Guides
+
+* [How to Read Structural Documents](how-to-read.md)
+  → Explains why “reading” is itself a structured act in this system, and how design thinking depends on navigation behavior.
+
+* [Cognitive Scaffolding as Structured Design](cognitive-scaffolding.md)
+  → Extends the concept of scaffolding from design artifacts to cognitive patterns — enabling reflection and meta-reasoning.
+
+---
+
 ## 📘 Applied Lenses in Mathematics
 
 This section explores how the lens-based structure of the Architecture Navigator  

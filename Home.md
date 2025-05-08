@@ -54,6 +54,39 @@ They are attempts to frame abstract math as reusable design reasoning.
 
 ---
 
+## 📘 Applied Lenses in Quantum Physics
+
+This section explores how the architecture navigator’s structural design approach
+can illuminate interpretive and epistemological challenges in quantum physics —
+especially around *observation, measurement, and reality*.
+
+These are not traditional physics papers.
+They are structured reasoning experiments grounded in cognitive design theory.
+
+### Included Lenses
+
+* [Measurement, Observation, and the Quantum Collapse](quantum-measurement-collapse.md)
+
+---
+
+## 📘 Structured Reading of DDIA
+
+This section reinterprets *Designing Data-Intensive Applications* not as a book —
+but as a **structured architectural corpus**.
+Each chapter is read as a reasoning artifact, not a set of facts.
+
+Articles in this series extract architectural lenses from DDIA using the navigator’s own design grammar.
+
+### Included Chapters
+
+* [Chapter 1 Literal](1-Ddia-Reliability-Literal.md)
+* [Chapter 1 Structured](1-Ddia-Reliability-Structured.md)
+* [Chapter 2 Literal](2-Ddia-Scalability-Literal.md)
+* [Chapter 2 Structured](2-Ddia-Scalability-Structured.md)
+
+
+---
+
 ### ⚠️ Note on Authorship and Intent
 
 These mathematical lenses were not written by a mathematician.

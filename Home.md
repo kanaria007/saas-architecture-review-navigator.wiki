@@ -49,6 +49,7 @@ They are attempts to frame abstract math as reusable design reasoning.
 - [Isomorphism as Structural Equivalence](group-isomorphism.md)
 - [Quotients as Abstraction Control](group-quotient-structure.md)
 - [Morphisms as Safe Transformation Contracts](morphisms.md)
+- [Hilbert's Sixth Problem as a Structural Reconstruction](hilbert-sixth-problem.md)
 
 ---
 
